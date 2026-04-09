@@ -1,0 +1,43 @@
+.sakura-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0; /* Đặt dưới các component khác */
+  overflow: hidden;
+}
+
+.sakura-petal {
+  position: absolute;
+  top: -10%;
+  background: linear-gradient(135deg, #ffb7c5 0%, #ff9eaf 100%);
+  border-radius: 100% 0 100% 0; /* Tạo hình cánh hoa */
+  opacity: 0.6;
+  animation-name: fall, sway;
+  animation-iteration-count: infinite, infinite;
+  animation-timing-function: linear, ease-in-out;
+  transform-origin: center;
+  box-shadow: 0 0 4px rgba(255, 183, 197, 0.4);
+}
+
+@keyframes fall {
+  0% {
+    top: -10%;
+    transform: rotate(0deg) translateZ(0);
+  }
+  100% {
+    top: 110%;
+    transform: rotate(720deg) translateZ(0);
+  }
+}
+
+@keyframes sway {
+  0%, 100% {
+    margin-left: 0;
+  }
+  50% {
+    margin-left: 80px;
+  }
+}

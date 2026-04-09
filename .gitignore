@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+backend/main.exe
+
+# Docker packaging artifacts
+deploy_build/
+app-deploy-package.tar.gz
+images.tar
+
+# Environment files (NEVER commit secrets)
+.env
+backend/.env
+*.env.local
+
+# Logs
+*.log
+err.txt
+err2.txt
+backend/err.txt
+backend/err2.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test & temp files
+backend/test_bitable.go
+backend/test_users.go
+backend/test_groups.go
+backend/emp_test.json
+backend/bitable_fields.json
+backend/tables.json
+
+# Go binaries
+*.exe
+backend/backend-app

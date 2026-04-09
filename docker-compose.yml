@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: attendance-backend:latest
+    container_name: lark-attendance-api
+    ports:
+      - "2709:2709"
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: attendance-frontend:latest
+    container_name: lark-attendance-web
+    ports:
+      - "2708:80"
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
