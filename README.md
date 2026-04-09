@@ -2,11 +2,11 @@
 
 > Hệ thống tự động hóa thu thập và phân tích dữ liệu **Chấm Công** từ **Lark (Feishu)** - Xây dựng bởi **RAITEK JSC**
 
-![Dashboard Preview](./frontend/src/assets/logo1.png)
+![Dashboard Preview](./frontend/src/assets/logo.png)
 
 ---
 
-## 📋 Mục lục
+## Mục lục
 
 - [Tổng quan](#-tổng-quan)
 - [Kiến trúc hệ thống](#️-kiến-trúc-hệ-thống)
@@ -149,7 +149,7 @@ npm run dev
 
 ---
 
-## ⚙️ Cấu hình biến môi trường
+## Cấu hình biến môi trường
 
 Tạo file `backend/.env` dựa theo mẫu sau:
 
@@ -188,7 +188,7 @@ FRONTEND_URL=http://localhost:2708
 
 ---
 
-## 📱 Hướng dẫn sử dụng
+## Hướng dẫn sử dụng
 
 ### Đăng nhập hệ thống
 - Tài khoản mặc định: **`admin`** / Mật khẩu: **`admin`**
